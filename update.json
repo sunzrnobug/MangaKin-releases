@@ -1,20 +1,20 @@
 {
   "windows": {
-    "url": "https://github.com/sunzrnobug/MangaKin-releases/releases/download/v1.3.0/MangaKin-1.3.0-windows-x64.zip",
-    "sha256": "d267fb8c20f5096a1ff996ab7b87516aace42b9ef48908b128200d15dc6c6f99",
+    "url": "https://github.com/sunzrnobug/MangaKin-releases/releases/download/v1.3.1/MangaKin-1.3.1-windows-x64.zip",
+    "sha256": "cc83b2882188e49acd7c4a4047663ff8eba47a9f647f96a463a028b000e4ab72",
     "installer": {
-      "url": "https://github.com/sunzrnobug/MangaKin-releases/releases/download/v1.3.0/MangaKin-1.3.0-windows-x64-setup.exe",
-      "sha256": "bde5885e5b87b6162fedf10073636c874d95a48e61282cac462c304e4ba00c90"
+      "url": "https://github.com/sunzrnobug/MangaKin-releases/releases/download/v1.3.1/MangaKin-1.3.1-windows-x64-setup.exe",
+      "sha256": "c5056042b4a9ea66b6df97e5a4f9c93cdc5d4ad10eff27fc3f5c1c646df73fa6"
     },
-    "version": "1.3.0",
-    "build": 4,
-    "notes": "新增立体封面、阅读快捷操作、小说卷页与漫画气泡翻译，支持整本翻译和续译。"
+    "version": "1.3.1",
+    "build": 5,
+    "notes": "封面从书架原位放大，展开为带阅读进度的藏书票。新增原创小说封面，阅读、收藏和管理操作集中在票面下方。"
   },
   "android": {
-    "url": "https://github.com/sunzrnobug/MangaKin-releases/releases/download/v1.3.0/MangaKin-1.3.0-android.apk",
-    "sha256": "ac8d1a60e9a3160477917357000a36c996822a05bfa1908bc37509b8a398cb89",
-    "version": "1.3.0",
-    "build": 4,
-    "notes": "新增立体封面、阅读快捷操作、小说卷页与漫画气泡翻译，支持整本翻译和续译。"
+    "url": "https://github.com/sunzrnobug/MangaKin-releases/releases/download/v1.3.1/MangaKin-1.3.1-android.apk",
+    "sha256": "294eb4a306f9ddeb7a638be33d292d981666a3944a7b373a37733232468de686",
+    "version": "1.3.1",
+    "build": 5,
+    "notes": "封面从书架原位放大，展开为带阅读进度的藏书票。新增原创小说封面，阅读、收藏和管理操作集中在票面下方。"
   }
 }
