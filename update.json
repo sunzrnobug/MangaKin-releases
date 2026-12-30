@@ -1,0 +1,16 @@
+{
+  "windows": {
+    "version": "1.1.0",
+    "build": 2,
+    "url": "https://github.com/sunzrnobug/MangaKin-releases/releases/download/v1.1.0/MangaKin-1.1.0-windows-x64.zip",
+    "sha256": "6106b5bcad70b894de0c4c98c0ab828877f3b24c752064dbae2878d7cd7ed294",
+    "notes": "新增小说书架、滚动与翻页阅读、自动合集、模型辅助与应用内更新。"
+  },
+  "android": {
+    "version": "1.1.0",
+    "build": 2,
+    "url": "https://github.com/sunzrnobug/MangaKin-releases/releases/download/v1.1.0/MangaKin-1.1.0-android.apk",
+    "sha256": "d22551aa6ae8e6d4b01ae18470fad83ac2e5c6e2279f6bc5c05b87a6c72865bb",
+    "notes": "新增小说书架、滚动与翻页阅读、自动合集、模型辅助与应用内更新。"
+  }
+}
