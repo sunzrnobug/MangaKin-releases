@@ -1,20 +1,20 @@
 {
   "windows": {
-    "version": "1.2.0",
-    "build": 3,
-    "url": "https://github.com/sunzrnobug/MangaKin-releases/releases/download/v1.2.0/MangaKin-1.2.0-windows-x64.zip",
-    "sha256": "01010c78c053b54118f2147668a9e3094313e90a4a7796b424025da54e2f2012",
+    "url": "https://github.com/sunzrnobug/MangaKin-releases/releases/download/v1.3.0/MangaKin-1.3.0-windows-x64.zip",
+    "sha256": "d267fb8c20f5096a1ff996ab7b87516aace42b9ef48908b128200d15dc6c6f99",
     "installer": {
-      "sha256": "4e37ed695a9bc30c7183fcd20485b49b626a25cd9ef88c4a10f7eb6dbdc39d37",
-      "url": "https://github.com/sunzrnobug/MangaKin-releases/releases/download/v1.2.0/MangaKin-1.2.0-windows-x64-setup.exe"
+      "url": "https://github.com/sunzrnobug/MangaKin-releases/releases/download/v1.3.0/MangaKin-1.3.0-windows-x64-setup.exe",
+      "sha256": "bde5885e5b87b6162fedf10073636c874d95a48e61282cac462c304e4ba00c90"
     },
-    "notes": "小说阅读、仓库导入与自动安装更新。1.1.0 请点「打开压缩包」，直接双击其中的 Setup 即可。"
+    "version": "1.3.0",
+    "build": 4,
+    "notes": "新增立体封面、阅读快捷操作、小说卷页与漫画气泡翻译，支持整本翻译和续译。"
   },
   "android": {
-    "version": "1.2.0",
-    "build": 3,
-    "url": "https://github.com/sunzrnobug/MangaKin-releases/releases/download/v1.2.0/MangaKin-1.2.0-android.apk",
-    "sha256": "980ecf5459af7ed21cda1374be3de71b102c3f3b1df06484cad6ec625d0d9a07",
-    "notes": "仓库源导入小说、纸质翻页、主题顶栏和字体切换。APK 下载校验后，按系统提示安装。"
+    "url": "https://github.com/sunzrnobug/MangaKin-releases/releases/download/v1.3.0/MangaKin-1.3.0-android.apk",
+    "sha256": "ac8d1a60e9a3160477917357000a36c996822a05bfa1908bc37509b8a398cb89",
+    "version": "1.3.0",
+    "build": 4,
+    "notes": "新增立体封面、阅读快捷操作、小说卷页与漫画气泡翻译，支持整本翻译和续译。"
   }
 }
