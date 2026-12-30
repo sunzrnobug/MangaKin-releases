@@ -1,16 +1,20 @@
 {
   "windows": {
-    "version": "1.1.0",
-    "build": 2,
-    "url": "https://github.com/sunzrnobug/MangaKin-releases/releases/download/v1.1.0/MangaKin-1.1.0-windows-x64.zip",
-    "sha256": "6106b5bcad70b894de0c4c98c0ab828877f3b24c752064dbae2878d7cd7ed294",
-    "notes": "新增小说书架、滚动与翻页阅读、自动合集、模型辅助与应用内更新。"
+    "version": "1.2.0",
+    "build": 3,
+    "url": "https://github.com/sunzrnobug/MangaKin-releases/releases/download/v1.2.0/MangaKin-1.2.0-windows-x64.zip",
+    "sha256": "01010c78c053b54118f2147668a9e3094313e90a4a7796b424025da54e2f2012",
+    "installer": {
+      "sha256": "4e37ed695a9bc30c7183fcd20485b49b626a25cd9ef88c4a10f7eb6dbdc39d37",
+      "url": "https://github.com/sunzrnobug/MangaKin-releases/releases/download/v1.2.0/MangaKin-1.2.0-windows-x64-setup.exe"
+    },
+    "notes": "小说阅读、仓库导入与自动安装更新。1.1.0 请点「打开压缩包」，直接双击其中的 Setup 即可。"
   },
   "android": {
-    "version": "1.1.0",
-    "build": 2,
-    "url": "https://github.com/sunzrnobug/MangaKin-releases/releases/download/v1.1.0/MangaKin-1.1.0-android.apk",
-    "sha256": "d22551aa6ae8e6d4b01ae18470fad83ac2e5c6e2279f6bc5c05b87a6c72865bb",
-    "notes": "新增小说书架、滚动与翻页阅读、自动合集、模型辅助与应用内更新。"
+    "version": "1.2.0",
+    "build": 3,
+    "url": "https://github.com/sunzrnobug/MangaKin-releases/releases/download/v1.2.0/MangaKin-1.2.0-android.apk",
+    "sha256": "980ecf5459af7ed21cda1374be3de71b102c3f3b1df06484cad6ec625d0d9a07",
+    "notes": "仓库源导入小说、纸质翻页、主题顶栏和字体切换。APK 下载校验后，按系统提示安装。"
   }
 }
